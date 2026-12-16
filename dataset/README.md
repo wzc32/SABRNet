@@ -17,7 +17,7 @@ This folder contains manual annotations of coastal aquaculture ponds in Fujian, 
 
 ## Annotation grid
 
-The mask spans 42,496 columns and 45,056 rows in WGS 84 (EPSG:4326). The pixel spacing is approximately 0.00008983153 degrees along each axis. The mask contains 2,115 nonempty blocks of 512 × 512 pixels.
+The mask spans 42,496 columns and 45,056 rows in WGS 84 (EPSG:4326). The spatial resolution is 10 m.
 
 | Mask value | Meaning | Pixels |
 | --- | --- | ---: |
